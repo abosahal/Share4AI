@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="256" height="256" role="img" aria-labelledby="t d">
+  <title id="t">Share4AI — مفهوم شعار «فقاعة الشين» (مسودة مفهوم، ليس شعارًا نهائيًا)</title>
+  <desc id="d">فقاعة محادثة بلون النخلة، بداخلها أسنان حرف الشين وثلاث نقاط بلون الزعفران ترمز للمجتمع ومؤشر الكتابة.</desc>
+  <path fill="#1c3a2e" d="M20 8H44A14 14 0 0 1 58 22V33A14 14 0 0 1 50 45.6L54 57L39 47H20A14 14 0 0 1 6 33V22A14 14 0 0 1 20 8Z"/>
+  <path fill="none" stroke="#fffaf3" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"
+        d="M46 27V33A4.5 4.5 0 0 1 37 33V29V33A4.5 4.5 0 0 1 28 33V29V33A4.5 4.5 0 0 1 19 33V30"/>
+  <circle cx="32.5" cy="15.5" r="2.6" fill="#e2a65a"/>
+  <circle cx="27.5" cy="21.5" r="2.6" fill="#e2a65a"/>
+  <circle cx="37.5" cy="21.5" r="2.6" fill="#e2a65a"/>
+</svg>
